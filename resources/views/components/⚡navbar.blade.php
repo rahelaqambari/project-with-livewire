@@ -5,6 +5,14 @@ use Livewire\Component;
 new class extends Component
 {
     //
+    //
+    public $myname = "Rahela";
+    public $date = 0;
+    public $greeting = "";
+
+    public function getValue($value){
+        $this->myname = $value;
+    }
 };
 ?>
 
