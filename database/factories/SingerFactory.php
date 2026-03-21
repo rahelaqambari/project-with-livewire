@@ -18,9 +18,9 @@ class SingerFactory extends Factory
     {
         return [
             //
-            "name"=>fake()->name(4),
-            "rating"=>fake()->numberBetween(1,10),
-            "author"=>fake()->name(),
+            "name"=>fake()->randomElement(['Hamid','Mohsen','Yasser','Meysam','Hamid']),
+            "last-name"=>fake()->name(),
+            "song-name"=>fake()->country(),
         ];
     }
 }
