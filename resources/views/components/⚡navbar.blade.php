@@ -13,6 +13,21 @@ new class extends Component
     public function getValue($value){
         $this->myname = $value;
     }
+
+        public function mount(){
+        date_default_timezone_set("Asia/Kabul");
+        $this->date = date('H');
+        if($this->date>=18){
+            $this->greeting = "Good Evening";
+        }
+        elseif ($this->date >= 12) {
+            $this->greeting = "Good Afternoon";
+        }
+        else {
+            $this->greeting = "Good Morning";
+        }
+    }
+
 };
 ?>
 
