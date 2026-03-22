@@ -32,7 +32,7 @@ new class extends Component
 ?>
 
 <div>
-    <div class=" w-full max-w-8/12 bg-gray-800 p-4 flex justufiy-between ">
+    <div  class="w-full max-w-6xl mx-auto bg-gray-800 rounded-b-xl backdrop-blur-2xl py-6 flex justify-between p-4">
         <h1>MUSIC</h1>
         <input class="p-4 border " placeholder="Search" />
         <div/>
