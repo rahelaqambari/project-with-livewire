@@ -12,6 +12,10 @@ new class extends Component
     public function mount(){
         $this->books = Singer::all();
     }
+     public function deletesinger($id){
+        $this->songId = $id;
+        $this->isModelOpen = true;
+    }
 };
 ?>
 
