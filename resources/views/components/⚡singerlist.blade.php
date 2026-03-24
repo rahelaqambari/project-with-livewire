@@ -19,9 +19,15 @@ new class extends Component
 
     // cancel
      public function cancel(){
-        $this->bookId = null;
+        $this->singerId = null;
         $this->isModelOpen = false;
     }
+     public function deleteBTN(){
+        $singer = Singer::findOrFail($this->singerId);
+        $singer>delete();
+        $this->singer = Singer::all();
+        $this->isModelOpen = false;
+
 };
 ?>
 
