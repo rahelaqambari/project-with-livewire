@@ -16,6 +16,12 @@ new class extends Component
         $this->songId = $id;
         $this->isModelOpen = true;
     }
+
+    // cancel
+     public function cancel(){
+        $this->bookId = null;
+        $this->isModelOpen = false;
+    }
 };
 ?>
 
