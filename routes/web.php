@@ -8,3 +8,10 @@ Route::get('/', function () {
 Route::get('/navbar', function () {
     return view('navbar');
 });
+
+Route::prefix('section')->group(function(){
+    Route::get('main',function(){
+
+    })
+});
+
