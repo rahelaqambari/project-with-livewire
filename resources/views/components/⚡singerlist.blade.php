@@ -32,6 +32,7 @@ new class extends Component
 ?>
 
 <div>
+  
     @if ($isModelOpen)
      <div class="absolute top-1/2 left-1/2 -translate-1/2 py-4 pl-3 px-5 rounded-md bg-white/90">
             <div class="flex flex-col gap-1">
