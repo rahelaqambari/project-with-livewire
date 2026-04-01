@@ -7,7 +7,8 @@
     @vite('resources/css/app.css')
 </head>
 <body>
-   <div class=" w-full min-h-screen justify-center items-center mt-12">
+   <div class=" w-full min-h-screen justify-center items-center mt-24">
+    <livewire:addsinger />
    </div>
    
 </body>
