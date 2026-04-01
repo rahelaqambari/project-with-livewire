@@ -19,6 +19,15 @@ new class extends Component
     public function getsong($song){
         $this->song = $song;
     }
+
+     public function insertsong(){
+        $song = new Singer();
+        $song->create([
+            "name"=>$this->name,
+            "lastName"=>$this->lastName,
+            "song"=>$this->song,
+        ]);
+    }
 };
 ?>
 
